@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "974648066671",
+    "project_id": "motionexam-f4244",
+    "storage_bucket": "motionexam-f4244.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:974648066671:android:270182c662d3969c43c39a",
+        "android_client_info": {
+          "package_name": "com.motionexam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-52_RafoPZrQ7FXZCIrDsVPyS1Ivsidw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
